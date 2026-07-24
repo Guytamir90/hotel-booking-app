@@ -1,0 +1,73 @@
+.room-details-page {
+  min-height: calc(100vh - 60px);
+  padding: 40px;
+  background-color: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.room-details-card {
+  width: 100%;
+  max-width: 700px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.room-details-card h1 {
+  color: #003580;
+  margin-bottom: 10px;
+}
+
+.hotel-name {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.room-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.room-info-grid p {
+  background-color: #eef5ff;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.book-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #0071c2;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.book-button:hover {
+  background-color: #005b9c;
+}
+
+.loading,
+.error-message {
+  padding: 40px;
+  text-align: center;
+}
+
+.error-message {
+  color: red;
+}
+
+.room-main-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}

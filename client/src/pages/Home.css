@@ -1,0 +1,66 @@
+.home {
+  min-height: calc(100vh - 60px);
+}
+
+.hero {
+  height: 90vh;
+
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+
+  color: white;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  text-align: center;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+
+  margin-bottom: 20px;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 15px;
+}
+
+.btn {
+  text-decoration: none;
+
+  background-color: #0071c2;
+
+  color: white;
+
+  padding: 12px 24px;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #005b9c;
+}
