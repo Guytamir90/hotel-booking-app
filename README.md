@@ -1,6 +1,6 @@
 # 🏨 Hotel Booking App
 
-A full-stack hotel booking application that allows users to browse hotels and rooms, register, log in, and create bookings.
+A full-stack hotel booking application that allows users to browse hotels, manage rooms, register, log in, and create bookings.
 
 ---
 
@@ -21,6 +21,8 @@ The application consists of a React client and a Node.js/Express server connecte
 - Create bookings
 - Booking availability validation
 - Role-based authorization (User/Admin)
+- Request logging with unique Request IDs
+- Basic application metrics endpoint
 - RESTful API
 - Responsive user interface
 
@@ -43,12 +45,18 @@ The application consists of a React client and a Node.js/Express server connecte
 - PostgreSQL
 - JWT Authentication
 - bcrypt
+- Request Logging
+- Basic Observability
+
+### Testing
+
+- Node.js Test Runner
 
 ---
 
 ## Project Structure
 
-```
+```text
 hotel-booking-app
 │
 ├── client
@@ -89,7 +97,7 @@ Create a `.env` file inside the `server` directory.
 
 Example:
 
-```
+```env
 DATABASE_URL=your_database_url
 JWT_SECRET=your_secret
 ```
@@ -98,14 +106,14 @@ JWT_SECRET=your_secret
 
 ## Running the Application
 
-Server:
+Start the server:
 
 ```bash
 cd server
 npm run dev
 ```
 
-Client:
+Start the client:
 
 ```bash
 cd client
@@ -123,6 +131,19 @@ The server provides REST APIs for:
 - Hotels
 - Rooms
 - Bookings
+
+---
+
+## Project Quality
+
+The project also includes:
+
+- Git branching workflow
+- Pull Requests and Code Reviews
+- Unit Tests
+- Request Logging
+- Basic Metrics Endpoint
+- Basic Security Hardening
 
 ---
 
