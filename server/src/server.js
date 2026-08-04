@@ -15,6 +15,8 @@ import { logger } from "./middlewares/logger.middleware.js";
 import metricsRoutes from "./routes/metrics.routes.js";
 
 const app = express();
+app.disable("x-powered-by");
+// Hide Express signature to reduce information exposure (Security Misconfiguration)
 
 const PORT = 8000;
 
